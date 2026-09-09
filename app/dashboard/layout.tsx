@@ -9,6 +9,7 @@ import {
   ShieldCheck,
 } from 'lucide-react';
 import SignOut from '@/components/SignOut';
+import PortalSidebar from '@/components/PortalSidebar';
 
 export default async function DashboardLayout({
   children,
@@ -24,7 +25,7 @@ export default async function DashboardLayout({
 
   return (
     <div className="portal">
-      <aside className="sidebar">
+      <PortalSidebar>
         <Link className="brand" href="/dashboard">
           <span className="brand-mark">HG</span>
           <span>Harbor Grant Network</span>
@@ -46,7 +47,7 @@ export default async function DashboardLayout({
         </nav>
 
         <SignOut />
-      </aside>
+      </PortalSidebar>
 
       <main className="portal-main">{children}</main>
     </div>
