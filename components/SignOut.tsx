@@ -1,0 +1,1 @@
+'use client';import {createClient} from '@/lib/supabase/client';import {LogOut} from 'lucide-react';import {useRouter} from 'next/navigation';export default function SignOut(){const router=useRouter();return <button className="side-logout" onClick={async()=>{await createClient().auth.signOut();router.push('/')}}><LogOut size={17}/>Log out</button>}
